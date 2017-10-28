@@ -31,3 +31,15 @@ val booksWith1StarRatings = rdd
     x.get("title")                //print first 5 book titles with 1 star rating
   })
 ```
+
+## Books with No Ratings
+
+```scala
+val booksWithNoRatings = rdd
+    .filter(_.get("reviewerRatings") != "")
+
+  booksWithNoRatings.distinct.take(5)
+    .foreach(x => println {
+      x.get("title")
+    })
+```
