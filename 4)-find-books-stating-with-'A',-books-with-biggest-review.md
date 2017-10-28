@@ -12,6 +12,8 @@ val booksStartsWithA = rdd
 First Filter the RDD dataset of books' title contains 'A' as the first letter.
 Then take few elements and print the title of the book.
 
+## Find books with Biggest review
+
 ```scala
 val booksWithBiggestReview = rdd 
     .map(x => (
