@@ -1,5 +1,7 @@
 # Books Analyzer
 
+Analyzing Huge Books Reviews Dataset using Apache Spark.
+
 ## What is Apache Spark?
 
 Apache Spark is a powerful open-source processing engine built around speed, ease of use, and sophisticated analytics. It was originally developed at UC Berkeley in 2009.
